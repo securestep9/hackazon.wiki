@@ -1,6 +1,6 @@
 # First read InstallationGuide:
 
-InstallationGuide.pdf
+[InstallationGuide.pdf](../files/Hackazon_User_Guide.pdf "Installation Guide")
 
 # or Wiki Hackazon
 
